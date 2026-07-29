@@ -1,0 +1,1541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bills Central</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="icon" type="image/x-icon" href="./assets/images/svg/fab-icon.svg">
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header
+        class="max-w-[1440px] xl:h-[810px] h-100 bg-[url('./assets/images/webp/background.webp')] bg-cover bg-no-repeat bg-center">
+
+        <div class="max-w-[1180px] mx-auto">
+
+            <!-- NAVBAR -->
+
+            <nav class="py-[16px] px-[20px] flex items-center justify-between relative">
+
+                <a href="#">
+                    <img width="105" height="40" src="./assets/images/webp/logo.webp" alt="logo">
+                </a>
+
+                <!-- MOBILE MENU CHECKBOX -->
+
+                <input type="checkbox" id="menu" class="peer hidden cursor-pointer">
+
+                <!-- MOBILE MENU BUTTON -->
+
+                <label for="menu" class="cursor-pointer lg:hidden">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+
+                    </svg>
+
+                </label>
+
+                <!-- DESKTOP MENU -->
+
+                <div class="hidden lg:flex items-center gap-[167px]">
+
+                    <ul class="flex gap-[24px]">
+
+                        <li
+                            class="helvetica-lite text-[#E7EDF1] cursor-pointer transition-all duration-300 hover:text-black text-[16px] leading-[113%]">
+                            About
+                        </li>
+
+                        <li
+                            class="helvetica-lite text-[#E7EDF1] cursor-pointer transition-all duration-300 hover:text-black text-[16px] leading-[113%]">
+                            How It Works
+                        </li>
+
+                        <li
+                            class="helvetica-lite text-[#E7EDF1] cursor-pointer transition-all duration-300 hover:text-black text-[16px] leading-[113%]">
+                            Services
+                        </li>
+
+                        <li
+                            class="helvetica-lite text-[#E7EDF1] cursor-pointer transition-all duration-300 hover:text-black text-[16px] leading-[113%]">
+                            Testimonials
+                        </li>
+
+                        <li
+                            class="helvetica-lite text-[#E7EDF1] cursor-pointer transition-all duration-300 hover:text-black text-[16px] leading-[113%]">
+                            Why Us
+                        </li>
+
+                        <li
+                            class="helvetica-lite text-[#E7EDF1] cursor-pointer transition-all duration-300 hover:text-black text-[16px] leading-[113%]">
+                            FAQ
+                        </li>
+
+                    </ul>
+
+                    <button
+                        class="helvetica-bold rounded-b-[20px] rounded-tr-[20px] border gap-[3px] py-[11.3px] pr-[20px] pl-[20px] flex items-center border-white bg-white transition-all duration-300 text-[16px] leading-[113%] font-bold text-[#00171F] hover:text-white hover:bg-[#003F63] hover:-translate-y-2 hover:shadow-lg">
+
+                        Get Started
+
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+                            <path d="M6 19L19 6M6.52 6H19V18.48" stroke="#00171F" stroke-width="1.93338"
+                                stroke-linecap="round" stroke-linejoin="round" />
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+                <!-- MOBILE MENU -->
+
+                <div
+                    class="absolute left-0 top-20 w-full bg-blue-400 hidden peer-checked:flex lg:hidden flex-col items-center gap-8 py-10">
+
+                    <a class="helvetica-lite text-[#E7EDF1] hover:text-black">
+                        About
+                    </a>
+
+                    <a class="helvetica-lite text-[#E7EDF1] hover:text-black">
+                        How It Works
+                    </a>
+
+                    <a class="helvetica-lite text-[#E7EDF1] hover:text-black">
+                        Services
+                    </a>
+
+                    <a class="helvetica-lite text-[#E7EDF1] hover:text-black">
+                        Testimonials
+                    </a>
+
+                    <a class="helvetica-lite text-[#E7EDF1] hover:text-black">
+                        Why Us
+                    </a>
+
+                    <a class="helvetica-lite text-[#E7EDF1] hover:text-black">
+                        FAQ
+                    </a>
+
+                    <button
+                        class="helvetica-bold rounded-b-[20px] rounded-tr-[20px] border gap-[3px] py-[11.3px] pr-[20px] pl-[20px] flex items-center border-white bg-white text-[16px] text-black">
+
+                        Get Started
+
+                    </button>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+        <!-- HERO CONTENT -->
+
+        <div class="lg:flex flex-col justify-center lg:items-start max-w-[1180px] px-[20px] mx-auto">
+
+            <div class="max-w-[612px] mx-auto xl:absolute left-[150px] top-[200px] mt-[80px] lg:mt-[122px] xl:mt-[1px]">
+
+                <h1
+                    class="helvetica-lite font-normal mb-[16px] text-white text-[40px] lg:text-[54px] xl:text-[64px] leading-[110%]">
+
+                    Easily Compare
+
+                    <span class="helvetica-bold">
+
+                        Energy, Gas, And Internet
+
+                    </span>
+
+                    Plans
+
+                </h1>
+
+                <p
+                    class="helvetica-lite max-w-[506px] mb-[42px] text-[#E6ECF0] text-[14px] lg:text-[16px] font-normal leading-[150%]">
+
+                    Find and switch to the best energy, gas, and internet plans with ease.
+
+                    Our platform simplifies your search, letting you compare providers and
+
+                    make informed decisions, all in one place.
+
+                </p>
+
+                <form action=""
+                    class="flex items-center justify-between max-w-[476px] bg-white p-[9px] pl-[10px] sm:pl-[22px] rounded-r-[100px] rounded-bl-[20px]">
+
+                    <input type="text" placeholder="Start typing your address"
+                        class="helvetica-lite text-[#7F8A8E] text-[14px] sm:text-[16px] border-0 outline-none w-full">
+
+                    <button
+                        class="helvetica-bold rounded-r-[50px] rounded-bl-[20px] font-bold text-[16px] border-[#00A8E8] bg-[#00A8E8] flex items-center gap-[3px] sm:px-[20px] px-[10px] py-[12px] text-white hover:-translate-y-2 hover:shadow-lg ease-out duration-300">
+
+                        Compare
+
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+                            <path d="M6 19L19 6M6.52 6H19V18.48" stroke="white" stroke-width="1.93338"
+                                stroke-linecap="round" stroke-linejoin="round" />
+
+                        </svg>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <img width="558" height="760" src="./assets/images/webp/image1.webp" alt="image"
+                class="mt-[70px] lg:mt-[109px] xl:absolute top-[80px] right-[150px] mx-auto">
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= TRUSTED COMPANIES ================= -->
+
+    <section>
+
+        <div
+            class="helvetica-lite text-[#003459] text-[30px] 2xl:mx-auto sm:mx-auto mx-[20px] xl:ml-[150px] sm:text-[34px] lg:text-[38px] font-normal leading-[111%] max-w-[548px] mt-[54px] mb-[30px] sm:mb-[65px]">
+
+            More than
+
+            <span class="helvetica-bold text-[#00A8E8] font-bold">
+
+                80,000
+
+            </span>
+
+            + companies trust bill central
+
+        </div>
+
+        <div class="overflow-hidden">
+
+            <div
+                class="flex w-max mx-auto animate-marquee items-center gap-[20px] sm:gap-[51px] mb-[50px] sm:mb-[90px] xl:mb-[162px]">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo1.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo2.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo3.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo4.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo5.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo6.webp" alt="logo">
+
+                <img class="h-[63px] w-[64px] object-contain" src="./assets/images/webp/logo7.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo1.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo2.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo3.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo4.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo5.webp" alt="logo">
+
+                <img class="h-[63px] w-[127px] object-contain" src="./assets/images/webp/logo6.webp" alt="logo">
+
+                <img class="h-[63px] w-[64px] object-contain" src="./assets/images/webp/logo7.webp" alt="logo">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SWITCHING ENERGY ================= -->
+
+    <section
+        class="flex flex-col lg:flex-row items-center justify-center gap-[50px] xl:gap-[75px] max-w-[1180px] mx-auto px-5 mb-[50px] sm:mb-[100px] xl:mb-[162px]">
+
+        <img width="507" height="451" src="./assets/images/webp/stress.webp" alt="stress" class="max-w-full">
+
+        <div class="max-w-[558px]">
+
+            <h1
+                class="helvetica-lite font-bold text-[30px] sm:text-[38px] lg:text-[48px] leading-[110%] text-[#00171F] mb-[16px]">
+
+                Switching Energy
+
+                <span class="font-normal">
+
+                    Made Simple
+
+                </span>
+
+            </h1>
+
+            <p class="helvetica-lite font-normal text-[16px] leading-[150%] text-[#1A2E35] mb-[38px]">
+
+                Say goodbye to confusing energy plans!
+
+                We simplify the process by providing clear and competitive electricity
+
+                and gas recommendations. Whether you're moving or just seeking a better
+
+                deal, our platform connects you with the best energy providers quickly
+
+                and easily, helping you save on energy bills.
+
+            </p>
+
+            <div class="max-w-[430px]">
+
+                <h2
+                    class="helvetica-lite font-normal text-[20px] sm:text-[24px] text-[#003459] leading-[110%] mb-[28px]">
+
+                    Benefits of Comparing Energy Plans
+
+                </h2>
+
+                <ul class="helvetica-lite list-disc  text-[16px] font-normal leading-[150%] text-[#1A2E35]">
+
+                    <li class="mb-[8px] pl-[20px]">
+                        Save money by finding cheaper deals.
+                    </li>
+
+                    <li class="mb-[8px] pl-[20px]">
+                        Get better customer service.
+                    </li>
+
+                    <li class="pl-[20px]">
+                        Explore greener, more sustainable energy options.
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <button
+                class="helvetica-bold font-bold hover:-translate-y-2 hover:shadow-lg text-[16px] flex gap-[3px] items-center py-[12px] px-[20px] mt-[42px] rounded-r-[50px] rounded-bl-[20px] text-white leading-[112%] bg-[#00A8E8]">
+
+                Compare With Us
+
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+                    <path d="M6 19L19 6M6.52 6H19V18.48" stroke="white" stroke-width="1.93338" stroke-linecap="round"
+                        stroke-linejoin="round" />
+
+                </svg>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SIMPLE STEPS ================= -->
+
+    <section class="w-full overflow-hidden bg-white mb-[50px] sm:mb-[100px] xl:mb-[162px]">
+
+        <div class="text-center px-5 pb-[58px]">
+
+            <h2
+                class="helvetica-lite text-[#00171F] text-[30px] sm:text-[40px] lg:text-[48px] leading-[110%] font-normal">
+
+                Simple Steps To
+
+                <span class="helvetica-bold font-bold">
+                    Switch
+                </span>
+
+            </h2>
+
+            <p class="helvetica-lite mt-[16px] text-[#5D5D5D] text-[14px] sm:text-[16px] leading-[163%] font-normal">
+
+                Lorem ipsum dolor sit amet consectetur.
+
+                Semper vitae nullam eget consectetur mi.
+
+                <br class="hidden sm:block">
+
+                Vulputate sapien a a bibendum
+
+            </p>
+
+        </div>
+
+
+        <!-- CARDS -->
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 min-h-[661px] px-[20px] mx-auto lg:px-0 max-w-[1440px]">
+
+            <!-- CARD 1 -->
+
+            <div
+                class="group relative min-h-[650px] overflow-hidden cursor-pointer border-r border-b lg:border-b-0 border-[#003459]/20">
+
+                <img src="./assets/images/jpg/women2.jpg" alt="Enter your location and preferences"
+                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+
+                <div
+                    class="absolute inset-0 z-10 bg-[#E1F3F9]/90 transition-transform duration-700 ease-out group-hover:-translate-y-full">
+                </div>
+
+                <div
+                    class="helvetica-lite absolute z-20 left-1/2 top-1/2 w-max max-w-[90%] text-[#00171F] text-[25px] lg:text-[32px] leading-[110%] font-normal [writing-mode:vertical-rl] rotate-180 -translate-x-1/2 -translate-y-1/2 transition-all duration-500 group-hover:opacity-0 group-hover:-translate-y-[40%]">
+
+                    <span class="helvetica-bold font-bold">
+                        1.
+                    </span>
+
+                    Enter Your Location And Preferences
+
+                </div>
+
+                <div
+                    class="absolute z-30 left-0 right-0 bottom-0 min-h-[245px] px-[25px] lg:px-[45px] py-[30px] lg:py-[36px] text-white bg-[#003F63] translate-y-full transition-transform duration-700 ease-out group-hover:translate-y-0">
+
+                    <h3 class="helvetica-lite text-[25px] lg:text-[32px] leading-[110%] font-normal mb-[18px]">
+
+                        1. Enter Your Location And Preferences
+
+                    </h3>
+
+                    <p class="helvetica-lite max-w-[360px] text-[15px] lg:text-[16px] leading-[163%]">
+
+                        Tell us where you live and what you are looking for.
+
+                        We will use your preferences to find suitable plans.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+
+            <div
+                class="group relative min-h-[650px] overflow-hidden cursor-pointer border-r sm:border-r-0 lg:border-r border-b lg:border-b-0 border-[#003459]/20">
+
+                <img src="./assets/images/jpg/business2.jpg" alt="Compare providers"
+                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+
+                <div
+                    class="absolute inset-0 z-10 bg-[#E1F3F9]/90 transition-transform duration-700 ease-out group-hover:-translate-y-full">
+                </div>
+
+                <div
+                    class="helvetica-lite absolute z-20 left-1/2 top-1/2 w-max max-w-[90%] text-[#00171F] text-[25px] lg:text-[32px] leading-[110%] font-normal [writing-mode:vertical-rl] rotate-180 -translate-x-1/2 -translate-y-1/2 transition-all duration-500 group-hover:opacity-0 group-hover:-translate-y-[40%]">
+
+                    <span class="helvetica-bold font-bold">
+                        2.
+                    </span>
+
+                    Compare Providers
+
+                </div>
+
+                <div
+                    class="absolute z-30 left-0 right-0 bottom-0 min-h-[245px] px-[25px] lg:px-[45px] py-[30px] lg:py-[36px] text-white bg-[#003F63] translate-y-full transition-transform duration-700 ease-out group-hover:translate-y-0">
+
+                    <h3 class="helvetica-lite text-[25px] lg:text-[32px] leading-[110%] font-normal mb-[18px]">
+
+                        2. Compare Providers
+
+                    </h3>
+
+                    <p class="helvetica-lite max-w-[360px] text-[15px] lg:text-[16px] leading-[163%]">
+
+                        Compare available providers and plans in one place
+
+                        so you can make the best decision for your needs.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+
+            <div
+                class="group relative min-h-[650px] overflow-hidden cursor-pointer border-r border-b lg:border-b-0 border-[#003459]/20">
+
+                <img src="./assets/images/jpg/women.jpg" alt="Switch easily"
+                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+
+                <div
+                    class="absolute inset-0 z-10 bg-[#E1F3F9]/90 transition-transform duration-700 ease-out group-hover:-translate-y-full">
+                </div>
+
+                <div
+                    class="helvetica-lite absolute z-20 left-1/2 top-1/2 w-max max-w-[90%] text-[#00171F] text-[25px] lg:text-[32px] leading-[110%] font-normal [writing-mode:vertical-rl] rotate-180 -translate-x-1/2 -translate-y-1/2 transition-all duration-500 group-hover:opacity-0 group-hover:-translate-y-[40%]">
+
+                    <span class="helvetica-bold font-bold">
+                        3.
+                    </span>
+
+                    Switch Easily
+
+                </div>
+
+                <div
+                    class="absolute z-30 left-0 right-0 bottom-0 min-h-[245px] px-[25px] lg:px-[45px] py-[30px] lg:py-[36px] text-white bg-[#003F63] translate-y-full transition-transform duration-700 ease-out group-hover:translate-y-0">
+
+                    <h3 class="helvetica-lite text-[25px] lg:text-[32px] leading-[110%] font-normal mb-[18px]">
+
+                        3. Switch Easily
+
+                    </h3>
+
+                    <p class="helvetica-lite max-w-[360px] text-[15px] lg:text-[16px] leading-[163%]">
+
+                        Complete the process in just a few clicks.
+
+                        We'll handle the rest and ensure a smooth transition
+
+                        to your new provider.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 4 -->
+
+            <div
+                class="group relative min-h-[650px] overflow-hidden cursor-pointer border-b lg:border-b-0 border-[#003459]/20">
+
+                <img src="./assets/images/jpg/business.jpg" alt="Choose the best plan"
+                    class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+
+                <div
+                    class="absolute inset-0 z-10 bg-[#E1F3F9]/90 transition-transform duration-700 ease-out group-hover:-translate-y-full">
+                </div>
+
+                <div
+                    class="helvetica-lite absolute z-20 left-1/2 top-1/2 w-max max-w-[90%] text-[#00171F] text-[25px] lg:text-[32px] leading-[110%] font-normal [writing-mode:vertical-rl] rotate-180 -translate-x-1/2 -translate-y-1/2 transition-all duration-500 group-hover:opacity-0 group-hover:-translate-y-[40%]">
+
+                    <span class="helvetica-bold font-bold">
+                        4.
+                    </span>
+
+                    Choose The Best Plan
+
+                </div>
+
+                <div
+                    class="absolute z-30 left-0 right-0 bottom-0 min-h-[245px] px-[25px] lg:px-[45px] py-[30px] lg:py-[36px] text-white bg-[#003F63] translate-y-full transition-transform duration-700 ease-out group-hover:translate-y-0">
+
+                    <h3 class="helvetica-lite text-[25px] lg:text-[32px] leading-[110%] font-normal mb-[18px]">
+
+                        4. Choose The Best Plan
+
+                    </h3>
+
+                    <p class="helvetica-lite max-w-[360px] text-[15px] lg:text-[16px] leading-[163%]">
+
+                        Find a plan that fits your lifestyle and budget,
+
+                        then enjoy a simple and stress-free switching experience.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- UTILITY COMPARISON SECTION -->
+     <section class="w-full bg-white ">
+      <div class="max-w-[1161px] mx-auto px-[20px]">
+        <div
+          class="flex flex-col lg:flex-row items-center justify-between gap-[75px]"
+        >
+          <!-- LEFT CONTENT -->
+          <div class="w-full lg:w-[50%]">
+            <h2
+              class="helvetica-lite text-[#00171F] mx-auto lg:mx-0 max-w-[456px] text-[34px] sm:text-[42px] lg:text-[48px] leading-[110%] mb-[46px]"
+            >
+              Comprehensive Utility
+              <span class="helvetica-lite font-bold"> Comparisons </span>
+            </h2>
+
+            <!-- ACCORDION -->
+            <div class="space-y-[14px]">
+              <!-- ACCORDION 1 -->
+              <div
+              class="utility-accordion group border border-[#E5E5E5] rounded-[4px] overflow-hidden transition-all duration-300"
+            >
+              <button
+                type="button"
+                class="accordion-btn w-full flex items-center justify-between p-[14px] text-left"
+              >
+                <div class="flex items-center gap-[12px]">
+                  <div
+                    class="accordion-icon flex items-center justify-center w-[64px] h-[64px] rounded-full bg-[#E8F8FC] text-[#00A8E8] transition-all duration-300"
+                  >
+                  <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" class="accordion-svg">
+                    <g clip-path="url(#clip0_83479_2726)">
+                    <path d="M13.0123 12.7354C12.4622 12.7354 12.0146 13.1829 12.0146 13.733C12.0146 14.2831 12.4622 14.7307 13.0123 14.7307H14.01V13.733C14.01 13.1829 13.5624 12.7354 13.0123 12.7354Z" fill="#007EA7"/>
+                    <path d="M20.9879 12.7354C20.4377 12.7354 19.9902 13.1829 19.9902 13.733V14.7307H20.9879C21.5379 14.7307 21.9855 14.2831 21.9855 13.733C21.9855 13.1829 21.538 12.7354 20.9879 12.7354Z" fill="#007EA7"/>
+                    <path d="M17.9984 16.7227H16.0029V25.3614H17.9984V16.7227Z" fill="#007EA7"/>
+                    <path d="M23.8554 31.6738H10.1445V34H23.8554V31.6738Z" fill="#007EA7"/>
+                    <path d="M25.0579 3.41425C23.0265 1.31648 20.3033 0.106423 17.3898 0.00681343C14.3331 -0.0975772 11.4397 1.00052 9.24298 3.09889C7.04912 5.19467 5.8214 8.02995 5.78594 11.0825C5.75692 13.5814 6.53275 15.9547 8.02934 17.9461C9.44685 19.8323 10.1201 22.1926 10.1438 25.3619H14.0106V16.7233H13.0129C11.3643 16.7233 10.023 15.382 10.023 13.7334C10.023 12.0848 11.3643 10.7436 13.0129 10.7436C14.6615 10.7436 16.0027 12.0848 16.0027 13.7334V14.7311H17.9981V13.7334C17.9981 12.0848 19.3393 10.7436 20.9879 10.7436C22.6365 10.7436 23.9778 12.0848 23.9778 13.7334C23.9778 15.382 22.6365 16.7233 20.9879 16.7233H19.9903V25.3619H23.8574C23.8905 22.192 24.5711 19.8215 25.9922 17.9183C27.4468 15.9704 28.2156 13.6526 28.2156 11.2153C28.2156 8.28754 27.0942 5.51707 25.0579 3.41425Z" fill="#007EA7"/>
+                    <path d="M23.8554 27.3545H10.1445V29.682H23.8554V27.3545Z" fill="#007EA7"/>
+                    </g>
+                    <defs>
+                    <clipPath id="clip0_83479_2726">
+                    <rect width="34" height="34" fill="#007EA7"/>
+                    </clipPath>
+                    </defs>
+                    </svg>
+                    
+                  </div>
+
+                  <span class="helvetica-lite text-[20px] sm:text-[24px] leading-[110%] text-[#00171F]">
+                    Electricity Plan Comparisons
+                  </span>
+                </div>
+
+
+                
+
+                <svg
+                  class="accordion-arrow w-[16px] h-[16px] transition-transform duration-300"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M6 9L12 15L18 9"
+                    stroke="#00171F"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+
+              <div
+                class="accordion-content grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-in-out"
+              >
+                <div class="overflow-hidden">
+                  <p
+                    class="helvetica-lite px-[56px] pb-[14px] pr-[25px] text-[16px] leading-[160%] text-[#5D5D5D]"
+                  >
+                  Whether you want renewable energy, low rates, or flexible contracts, we’ll help you find the best provider.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+              <!-- ACCORDION 2 -->
+              <div
+                class="utility-accordion group border border-[#E5E5E5] rounded-[4px] overflow-hidden transition-all duration-300"
+              >
+                <button
+                  type="button"
+                  class="accordion-btn w-full flex items-center justify-between p-[14px] text-left"
+                >
+                  <div class="flex items-center gap-[12px]">
+                    <div
+                      class="accordion-icon flex items-center justify-center w-[64px] h-[64px] rounded-full bg-[#E8F8FC] text-[#00A8E8] transition-all duration-300"
+                    >
+                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" >
+                        <g clip-path="url(#clip0_83479_2754)">
+                        <path d="M3.75 0C2.38662 0 1.25 1.13662 1.25 2.5V28.75C1.25007 29.4403 1.80967 29.9999 2.5 30H17.5C18.1903 29.9999 18.7499 29.4403 18.75 28.75V23.125C18.75 22.7798 19.0298 22.5 19.375 22.5H20C20.7052 22.5 21.25 23.0448 21.25 23.75V25C21.25 27.0563 22.9437 28.75 25 28.75C27.0563 28.75 28.75 27.0563 28.75 25V8.75C28.75 7.57076 28.1944 6.45706 27.251 5.74951L23.2495 2.74902C22.6388 2.29109 21.8582 2.51259 21.499 3.00049C21.0895 3.55675 21.1974 4.33718 21.7505 4.75098L23.2495 5.87402C23.5648 6.11016 23.7502 6.48111 23.75 6.875V10C23.75 11.153 24.5589 12.1419 25.6323 12.4219C25.9656 12.5088 26.25 12.7798 26.25 13.125V25C26.25 25.7052 25.7052 26.25 25 26.25C24.2948 26.25 23.75 25.7052 23.75 25V23.75C23.75 21.6937 22.0563 20 20 20H19.375C19.0298 20 18.75 19.7202 18.75 19.375V2.5C18.75 1.13662 17.6134 3.75e-08 16.25 3.75e-08L3.75 0ZM4.375 2.5H15.625C15.9712 2.5 16.25 2.77875 16.25 3.125V11.875C16.25 12.2212 15.9712 12.5 15.625 12.5H4.375C4.02875 12.5 3.75 12.2212 3.75 11.875V3.125C3.75 2.77875 4.02875 2.5 4.375 2.5Z" fill="#007EA7"/>
+                        </g>
+                        <defs>
+                        <clipPath id="clip0_83479_2754">
+                        <rect width="30" height="30" fill="white"/>
+                        </clipPath>
+                        </defs>
+                        </svg>
+                        
+                    </div>
+
+                    <span class="helvetica-lite text-[20px] sm:text-[24px] leading-[110%] text-[#00171F]">
+                      Gas Plan Comparisons
+                    </span>
+                  </div>
+
+                  <svg
+                    class="accordion-arrow w-[16px] h-[16px] transition-transform duration-300"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M6 9L12 15L18 9"
+                      stroke="#00171F"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+
+                <div
+                  class="accordion-content grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-in-out"
+                >
+                  <div class="overflow-hidden">
+                    <p
+                      class="helvetica-lite px-[56px] pb-[14px] pr-[25px] text-[16px] leading-[160%] text-[#5D5D5D]"
+                    >
+                    Whether you want renewable energy, low rates, or flexible contracts, we’ll help you find the best provider.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ACCORDION 3 -->
+              <div
+                class="utility-accordion group border border-[#E5E5E5] rounded-[4px] overflow-hidden transition-all duration-300"
+              >
+                <button
+                  type="button"
+                  class="accordion-btn w-full flex items-center justify-between p-[14px] text-left"
+                >
+                  <div class="flex items-center gap-[12px]">
+                    <div
+                      class="accordion-icon flex items-center justify-center w-[64px] h-[64px] rounded-full bg-[#E8F8FC] text-[#00A8E8] transition-all duration-300"
+                    >
+                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_83479_2762)">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M29.9998 15.4216C29.9998 13.0491 29.3861 10.8216 28.3111 8.88538C32.8936 -1.48712 23.3998 0.0316301 22.8711 0.13538C20.8598 0.52913 18.9998 1.16038 17.2836 1.96163C17.0288 1.94745 16.7737 1.94036 16.5186 1.94038C10.1123 1.94038 4.74982 6.40788 3.37732 12.3979C6.75482 8.61038 9.11732 7.08163 10.5323 6.47038C10.3073 6.67205 10.0857 6.8758 9.86732 7.08163L9.65482 7.28788C9.51065 7.42455 9.36815 7.56288 9.22732 7.70288L8.98232 7.95288C8.85732 8.07871 8.7344 8.20538 8.61357 8.33288L8.35857 8.60288C7.8619 9.1331 7.38249 9.67922 6.92107 10.2404C6.74803 10.449 6.57719 10.6594 6.40857 10.8716L6.15857 11.1879L5.92982 11.4879L5.67232 11.8279L5.49732 12.0691C4.98928 12.7625 4.50239 13.4712 4.03732 14.1941L4.03482 14.1979C3.91899 14.3787 3.80649 14.557 3.69732 14.7329L3.67982 14.7616C3.56982 14.9375 3.46357 15.1116 3.36107 15.2841L3.34982 15.3016C3.07232 15.7658 2.8169 16.2087 2.58357 16.6304C1.36982 18.8304 0.778571 20.3679 0.753571 20.4591C-3.08143 34.1666 8.88482 28.3779 10.5548 27.5141C12.4089 28.4297 14.4495 28.9045 16.5173 28.9016C22.3798 28.9016 27.3673 25.1604 29.2236 19.9354H22.1411C21.0923 21.7054 19.0748 22.9054 16.7561 22.9054C13.3598 22.9054 10.6061 20.3316 10.6061 17.1579H29.8886C29.9627 16.5887 29.9998 16.0108 29.9998 15.4216ZM27.4811 2.15538C28.6423 2.93913 29.5736 4.16788 27.9736 8.31288C26.4282 5.82674 24.118 3.90907 21.3898 2.84788C22.6373 2.24538 25.7273 0.97163 27.4811 2.15538ZM2.80982 27.4866C1.86357 26.5166 1.69732 24.1554 3.78357 19.8516C4.83416 22.8597 6.91299 25.4002 9.65357 27.0254C8.30357 27.7691 4.71607 29.4429 2.80982 27.4866ZM10.5748 13.4704C10.6823 10.3854 13.3686 7.91538 16.6673 7.91538C19.9673 7.91538 22.6511 10.3854 22.7598 13.4704H10.5748Z" fill="#007EA7"/>
+                        </g>
+                        <defs>
+                        <clipPath id="clip0_83479_2762">
+                        <rect width="30" height="30" fill="white"/>
+                        </clipPath>
+                        </defs>
+                        </svg>
+                        
+                    </div>
+
+                    <span class="helvetica-lite text-[20px] sm:text-[24px] leading-[110%] text-[#00171F]">
+                      Internet Plan Comparisons
+                    </span>
+                  </div>
+
+                  <svg
+                    class="accordion-arrow w-[16px] h-[16px] transition-transform duration-300"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M6 9L12 15L18 9"
+                      stroke="#00171F"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+
+                <div
+                  class="accordion-content grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-in-out"
+                >
+                  <div class="overflow-hidden">
+                    <p
+                      class="helvetica-lite px-[56px] pb-[14px] pr-[25px] text-[16px] leading-[160%] text-[#5D5D5D]"
+                    >
+                    Whether you want renewable energy, low rates, or flexible contracts, we’ll help you find the best provider.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ACCORDION 4 -->
+              <div
+                class="utility-accordion group border border-[#E5E5E5] rounded-[4px] overflow-hidden transition-all duration-300"
+              >
+                <button
+                  type="button"
+                  class="accordion-btn w-full flex items-center justify-between p-[14px] text-left"
+                >
+                  <div class="flex items-center gap-[12px]">
+                    <div
+                      class="accordion-icon flex items-center justify-center w-[64px] h-[64px] rounded-full bg-[#E8F8FC] text-[#00A8E8] transition-all duration-300"
+                    >
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M31.8425 16.4179L28.3766 11.3129L31.8425 6.20793C32.0045 5.96444 32.0438 5.6605 31.9495 5.384C31.8543 5.10751 31.6364 4.89051 31.359 4.79901L20.0466 1.04904C19.6419 0.912602 19.2043 1.06641 18.9699 1.41797L16 5.87288L13.03 1.41797C12.7938 1.0646 12.3525 0.911664 11.9533 1.04904L0.640889 4.79901C0.363517 4.89057 0.145581 5.10757 0.0503942 5.384C-0.0439176 5.6605 -0.0045429 5.96444 0.157518 6.208L3.62337 11.313L0.157581 16.4179C-0.0044804 16.6614 -0.0438551 16.9654 0.0504567 17.2418C0.145643 17.5183 0.363579 17.7353 0.640952 17.8268L11.9534 21.5768C12.3515 21.7107 12.7944 21.5613 13.03 21.2079L16 16.753L18.97 21.2079C19.2059 21.5616 19.649 21.7106 20.0467 21.5768L31.3591 17.8268C31.6365 17.7353 31.8544 17.5183 31.9496 17.2418C32.0439 16.9654 32.0045 16.6614 31.8425 16.4179ZM16 14.0751L7.71365 11.313L16 8.55085L24.2864 11.313L16 14.0751Z" fill="#007EA7"/>
+                        <path d="M20.6397 23.3563C19.4597 23.7522 18.1256 23.3229 17.4098 22.2485L16 20.1338L14.59 22.2485C13.8755 23.3208 12.543 23.7541 11.3554 23.3545L3.8125 20.8403V26.3134C3.8125 26.7172 4.07069 27.0752 4.45337 27.2024L15.6978 30.9506C15.7317 30.9625 15.7655 30.9716 15.7994 30.979C15.7994 30.979 15.8003 30.979 15.8003 30.9799H15.8013C15.8672 30.9936 15.934 31.001 16 31.001C16.0705 31.001 16.14 30.9927 16.2096 30.9771C16.2407 30.9698 16.2709 30.9616 16.3012 30.9515L27.5465 27.2025C27.9291 27.0752 28.1873 26.7172 28.1873 26.3134V20.8405L20.6397 23.3563Z" fill="#007EA7"/>
+                        </svg>
+                        
+                    </div>
+
+                    <span class="helvetica-lite text-[20px] sm:text-[24px] leading-[110%] text-[#00171F]">
+                      Bundle Packages
+                    </span>
+                  </div>
+
+                  <svg
+                    class="accordion-arrow w-[16px] h-[16px] transition-transform duration-300"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M6 9L12 15L18 9"
+                      stroke="#00171F"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+
+                <div
+                  class="accordion-content grid grid-rows-[0fr] transition-[grid-template-rows] duration-500 ease-in-out"
+                >
+                  <div class="overflow-hidden">
+                    <p
+                      class="helvetica-lite px-[56px] pb-[14px] pr-[25px] text-[16px] leading-[160%] text-[#5D5D5D]"
+                    >
+                    Whether you want renewable energy, low rates, or flexible contracts, we’ll help you find the best provider.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT IMAGE -->
+          <div class="relative w-full lg:w-[50%] flex justify-center max-w-[497px]">
+            <div
+              class="absolute left-[-33px] top-[38px] w-[calc(100%-40px)] h-full bg-[#003F63] rounded-[2px]"
+            ></div>
+
+            <img
+              width="497"
+              height="497"
+              id="utility-image"
+              src="./assets/images/webp/profile1.webp"
+              alt="Utility comparison"
+              class="relative z-10 w-full object-cover rounded-[2px] transition-all duration-500 max-w-[497px] h-[497px] justify-content-start"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--                    WHY CHOOSE US                          -->
+    <!-- ========================================================= -->
+
+    <section id="why-us" class=" py-[50px] sm:py-[100px] xl:py-[162px]">
+
+        <div class="max-w-[1180px] mx-auto px-5">
+
+            <div class="text-center helvetica-lite max-w-[620px] mx-auto">
+
+                <h2 class="text-[#00171F] text-[36px] sm:text-[40px] lg:text-[48px] leading-[110%] mb-[16px]">
+
+                    Why Choose Us For
+
+                    <span class="font-bold">
+                        Utilities
+                    </span>
+
+                </h2>
+
+
+                <p class="text-[14px] sm:text-[16px] leading-[150%] font-normal text-[#1A2E35]">
+                    This emphasizes both the action and the benefits, drawing in potential customers with a clear value
+                    proposition. Let me know if you'd like any adjustments!
+                </p>
+
+            </div>
+
+
+            <div class="flex-column lg:flex gap-10 mt-[20px] sm:mt-[40px] lg:mt-[58px] items-center">
+
+                <div class="bg-[#003459] max-w-[424px] p-[40px] my-[30px] lg:my-0 mx-auto">
+                    <img src="./assets/images/webp/like.webp" alt="Why Choose Us" width="233" height="240" class="mt-[16px]">
+                    <h3
+                        class="helvetica-lite mt-[52px] mb-[12px] font-normal text-[20px] sm:text-[24px] leading-[110%] text-[#FFFFFF]">
+                        Tailored Recommendations</h3>
+                    <p class="helvetica-lite font-normal mb-[22px] text-[14px] sm:text-[16px] text-[#E5EBEE] leading-[150%] max-w-[344px] xl:min-w-[344px]">
+                        Our platform analyzes your unique energy needs and preferences to suggest the best utility
+                        providers, ensuring you get the most personalized options available.</p>
+                    <button
+                        class="bg-white rounded-[446px] py-[12px] px-[24px] hover:-translate-y-2 hover:shadow-lg ease-out duration-300"><svg
+                            width="16" height="28" viewBox="0 0 16 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14 14L2 14M9.63636 18L14 14L9.63636 10" stroke="#010101" stroke-width="1.8"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 ">
+
+
+                    <div class="bg-white rounded-[4px] p-[24px] border border-[#E6E8E9] shadow-[0_0_13.9px0#0000001A]">
+
+                        <img src="./assets/images/webp/stability.webp" alt="Compare" width="60" height="60">
+
+
+                        <h3
+                            class="helvetica-lite text-[#010101] max-w-[286px] text-[20px] sm:text-[24px] mt-[17px] font-normal leading-[108%]">
+                            Simplified Comparison Process
+                        </h3>
+
+
+                        <p
+                            class="helvetica-lite mt-3 text-[#1A2E35] text-[14px] sm:text-[16px] leading-[150%] font-normal max-w-[286px]">
+                            Our intuitive platform lets you compare the best utility providers in one place, helping you
+                            make a quick and informed decision.
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="bg-white rounded-[4px] p-6 border bordr-[#E6E8E9] shadow-[0_0_13.9px0#0000001A]">
+
+                        <img src="./assets/images/webp/working-time.webp" alt="Save" cwidth="60" height="60">
+
+
+                        <h3
+                            class="helvetica-lite text-[#010101] max-w-[286px] text-[20px] sm:text-[24px] mt-[18px] font-normal leading-[110%]">
+
+                            Save Time And Money
+
+                        </h3>
+
+
+                        <p
+                            class="helvetica-lite mt-3 text-[#1A2E35] text-[14px] sm:text-[16px] leading-[150%] font-normal max-w-[286px]">
+                            With up-to-date plans and pricing, you can be sure you’re getting the most competitive rates
+                            available.
+                        </p>
+
+
+                    </div>
+
+
+
+                    <div class="bg-white rounded-[4px] p-6 border border-[#E6E8E9] shadow-[0_0_13.9px0#0000001A]">
+
+                        <img src="./assets/images/webp/paper.webp" alt="Recommendations" width="60" height="60">
+
+
+                        <h3
+                            class="helvetica-lite text-[#010101] max-w-[286px] text-[20px] sm:text-[24px] mt-[18px] font-normal leading-[110%]">
+
+                            No Service Interruptions
+
+                        </h3>
+
+                        <p
+                            class="helvetica-lite mt-3 pb-[px] text-[#1A2E35] text-[14px] sm:text-[16px] leading-[150%] pb-[48px] font-normal max-w-[286px]">
+                            We take care of the entire switching process so you can enjoy a hassle-free experience with
+                            zero downtime.
+                        </p>
+
+
+                    </div>
+
+
+
+                    <div class="bg-white rounded-[4px] p-6 border border-[#E6E8E9] shadow-[0_0_13.9px0#0000001A]">
+
+                        <img src="./assets/images/webp/costumer-service.webp" alt="Support" width="60" height="60">
+
+
+                        <h3 class="text-[#010101] max-w-[286px] text-[20px] sm:text-[24px] mt-[18px] font-normal leading-[110%]">
+
+                            Comprehensive Support
+
+                        </h3>
+
+
+                        <p class="mt-3 text-[#1A2E35] text-[14px] sm:text-[16px] leading-[150%] font-normal max-w-[286px]">
+                            Whether you need assistance selecting a plan or during the switch, our dedicated support
+                            team is here to help every step of the way.
+                        </p>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+   
+    <section class="pb-[50px] sm:pb-[100px] xl:pb-[162px] bg-white overflow-hidden">
+      <div class="px-[20px] xl:px-[78px] max-w-[1320px] mx-auto">
+        <!-- Heading -->
+
+        <div class="text-center mb-[62px]">
+          <h2 class="helvetica-lite text-[30px] sm:text-[38px] lg:text-[48px] leading-[110%] text-[#00171F]">
+            Our
+            <span class="helvetica-bold"> Testimonials </span>
+          </h2>
+
+          <p
+            class="max-w-[490px] helvetica-lite text-[16px] leading-[150%] text-[#1A2E35]  mx-auto mt-[16px]"
+          >
+            Lorem ipsum dolor sit amet consectetur. Semper vitae nullam eget
+            consectetur mi. Vulputate sapien a a bibendum.
+          </p>
+        </div>
+
+        <div class="relative">
+          <!-- Prev -->
+
+          <button
+            class="testimonial-prev absolute left-[-22px] top-1/2 -translate-y-1/2 z-20 w-[40px] h-[40px] rounded-full border border-[#003459] bg-white flex items-center justify-center transition hover:bg-[#003459] hover:text-white"
+          >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16.5198 2.40018C16.6643 2.53412 16.781 2.6952 16.8632 2.87423C16.9454 3.05326 16.9915 3.24673 16.9989 3.44359C17.0064 3.64046 16.9749 3.83685 16.9065 4.02157C16.838 4.20629 16.7338 4.37571 16.5998 4.52015L9.54606 12L16.5998 19.4799C16.7338 19.6244 16.838 19.7938 16.9064 19.9785C16.9749 20.1632 17.0063 20.3596 16.9989 20.5565C16.9915 20.7533 16.9453 20.9468 16.8631 21.1258C16.7809 21.3048 16.6643 21.4659 16.5198 21.5999C16.3754 21.7338 16.206 21.838 16.0213 21.9065C15.8365 21.9749 15.6402 22.0064 15.4433 21.9989C15.2464 21.9915 15.053 21.9454 14.874 21.8632C14.6949 21.781 14.5338 21.6643 14.3999 21.5199L6.40017 13.02C6.14293 12.7426 6 12.3783 6 12C6 11.6217 6.14293 11.2574 6.40017 10.98L14.3999 2.48018C14.5338 2.33571 14.6949 2.21904 14.8739 2.13684C15.053 2.05463 15.2464 2.0085 15.4433 2.00107C15.6402 1.99364 15.8365 2.02506 16.0213 2.09354C16.206 2.16202 16.3754 2.26622 16.5198 2.40018Z" fill="#00171F"/>
+            </svg>
+            
+          </button>
+
+          <!-- Next -->
+
+          <button
+          class="testimonial-next absolute right-[-22px] top-1/2 -translate-y-1/2 z-20 w-[40px] h-[40px] rounded-full border border-[#003459] bg-white flex items-center justify-center transition hover:bg-[#003459] hover:text-white"
+        >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="rotate-180">
+          <path d="M16.5198 2.40018C16.6643 2.53412 16.781 2.6952 16.8632 2.87423C16.9454 3.05326 16.9915 3.24673 16.9989 3.44359C17.0064 3.64046 16.9749 3.83685 16.9065 4.02157C16.838 4.20629 16.7338 4.37571 16.5998 4.52015L9.54606 12L16.5998 19.4799C16.7338 19.6244 16.838 19.7938 16.9064 19.9785C16.9749 20.1632 17.0063 20.3596 16.9989 20.5565C16.9915 20.7533 16.9453 20.9468 16.8631 21.1258C16.7809 21.3048 16.6643 21.4659 16.5198 21.5999C16.3754 21.7338 16.206 21.838 16.0213 21.9065C15.8365 21.9749 15.6402 22.0064 15.4433 21.9989C15.2464 21.9915 15.053 21.9454 14.874 21.8632C14.6949 21.781 14.5338 21.6643 14.3999 21.5199L6.40017 13.02C6.14293 12.7426 6 12.3783 6 12C6 11.6217 6.14293 11.2574 6.40017 10.98L14.3999 2.48018C14.5338 2.33571 14.6949 2.21904 14.8739 2.13684C15.053 2.05463 15.2464 2.0085 15.4433 2.00107C15.6402 1.99364 15.8365 2.02506 16.0213 2.09354C16.206 2.16202 16.3754 2.26622 16.5198 2.40018Z" fill="#00171F"/>
+          </svg>
+          
+        </button>
+
+          <!-- Swiper -->
+
+          <div class="swiper testimonialSwiper">
+            <div class="swiper-wrapper">
+              <!-- Card -->
+
+             
+              <div class="swiper-slide mr-[20px]">
+                <div
+                  class=" max-w-[364px] bg-white rounded-[4px] border border-[#E5E5E5] shadow-[0_0_13.9px_0_#0000001A] p-5"
+                >
+                  <div class="flex items-center gap-[8px]">
+                    <!-- Profile -->
+
+                    <img
+                      src="./assets/images/svg/img1.svg"
+                      class="w-[60px] h-[60px] rounded-full object-cover"
+                      alt="profile"
+                    />
+
+                    <div>
+                      <h3 class="text-[24px] text-[#000000] leading-[150%] fw-normal">
+                       Cameron
+                      </h3>
+
+                      <p class="text-[#808080] opacity-50 text-[16px] leading-[150%]">@cameron</p>
+                    </div>
+                  </div>
+
+                  <!-- Stars -->
+
+                  <img
+                    src="./assets/images/webp/star.webp"
+                    class="mt-[24px] h-[18px]"
+                    alt="stars"
+                  />
+
+                  <p
+                    class="mt-[18px] text-[16px] leading-[150%] text-[#1A2E35]"
+                  >
+                  Lorem adipis cing elit ipsum dolor sit amet, consectetur adipis cing elit. Vivamus lacinia odio  adipiscing elit vitae vestibulum vestibulum.
+                  </p>
+                </div>
+              </div>
+              <div class="swiper-slide mr-[20px]">
+                <div
+                  class=" max-w-[364px] bg-white rounded-[4px] border border-[#E5E5E5] shadow-[0_0_13.9px_0_#0000001A] p-5"
+                >
+                  <div class="flex items-center gap-[8px]">
+                    <!-- Profile -->
+
+                    <img
+                      src="./assets/images/svg/img2.svg"
+                      class="w-[60px] h-[60px] rounded-full object-cover"
+                      alt="profile"
+                    />
+
+                    <div>
+                      <h3 class="text-[24px] text-[#000000] leading-[150%] fw-normal">
+                       Ronald
+                      </h3>
+
+                      <p class="text-[#808080] opacity-50 text-[16px] leading-[150%]">@ronald</p>
+                    </div>
+                  </div>
+
+                  <!-- Stars -->
+
+                  <img
+                    src="./assets/images/webp/star.webp"
+                    class="mt-[24px] h-[18px]"
+                    alt="stars"
+                  />
+
+                  <p
+                    class="mt-[18px] text-[16px] leading-[150%] text-[#1A2E35]"
+                  >
+                  Lorem adipis cing elit ipsum dolor sit amet, consectetur adipis cing elit. Vivamus lacinia odio  adipiscing elit vitae vestibulum vestibulum.
+                  </p>
+                </div>
+              </div>
+              <div class="swiper-slide mr-[20px]">
+                <div
+                  class=" max-w-[364px] bg-white rounded-[4px] border border-[#E5E5E5] shadow-[0_0_13.9px_0_#0000001A] p-5"
+                 >
+                  <div class="flex items-center gap-[8px]">
+                    <!-- Profile -->
+
+                    <img
+                      src="./assets/images/svg/img3.png"
+                      class="w-[60px] h-[60px] rounded-full object-cover"
+                      alt="profile"
+                    />
+
+                    <div>
+                      <h3 class="text-[24px] text-[#000000] leading-[150%] fw-normal">
+                        Jay Shah
+                      </h3>
+
+                      <p class="text-[#808080] opacity-50 text-[16px] leading-[150%]">@jayshah</p>
+                    </div>
+                  </div>
+
+                  <!-- Stars -->
+
+                  <img
+                    src="./assets/images/webp/star.webp"
+                    class="mt-[24px] h-[18px]"
+                    alt="stars"
+                  />
+
+                  <p
+                    class="mt-[18px] text-[16px] leading-[150%] text-[#1A2E35]"
+                  >
+                  Lorem adipis cing elit ipsum dolor sit amet, consectetur adipis cing elit. Vivamus lacinia odio  adipiscing elit vitae vestibulum vestibulum.
+                  </p>
+                </div>
+              </div>
+              <div class="swiper-slide mr-[20px]">
+                <div
+                  class=" max-w-[364px] bg-white rounded-[4px] border border-[#E5E5E5] shadow-[0_0_13.9px_0_#0000001A] p-5"
+                >
+                  <div class="flex items-center gap-[8px]">
+                    <!-- Profile -->
+
+                    <img
+                      src="./assets/images/svg/img1.svg"
+                      class="w-[60px] h-[60px] rounded-full object-cover"
+                      alt="profile"
+                    />
+
+                    <div>
+                      <h3 class="text-[24px] text-[#000000] leading-[150%] fw-normal">
+                       Cameron
+                      </h3>
+
+                      <p class="text-[#808080] opacity-50 text-[16px] leading-[150%]">@cameron</p>
+                    </div>
+                  </div>
+
+                  <!-- Stars -->
+
+                  <img
+                    src="./assets/images/webp/star.webp"
+                    class="mt-[24px] h-[18px]"
+                    alt="stars"
+                  />
+
+                  <p
+                    class="mt-[18px] text-[16px] leading-[150%] text-[#1A2E35]"
+                  >
+                  Lorem adipis cing elit ipsum dolor sit amet, consectetur adipis cing elit. Vivamus lacinia odio  adipiscing elit vitae vestibulum vestibulum.
+                  </p>
+                </div>
+              </div>
+              <div class="swiper-slide mr-[20px]">
+                <div
+                  class=" max-w-[364px] bg-white rounded-[4px] border border-[#E5E5E5] shadow-[0_0_13.9px_0_#0000001A] p-5"
+                >
+                  <div class="flex items-center gap-[8px]">
+                    <!-- Profile -->
+
+                    <img
+                      src="./assets/images/svg/img2.svg"
+                      class="w-[60px] h-[60px] rounded-full object-cover"
+                      alt="profile"
+                    />
+
+                    <div>
+                      <h3 class="text-[24px] text-[#000000] leading-[150%] fw-normal">
+                       Ronald
+                      </h3>
+
+                      <p class="text-[#808080] opacity-50 text-[16px] leading-[150%]">@ronald</p>
+                    </div>
+                  </div>
+
+                  <!-- Stars -->
+
+                  <img
+                    src="./assets/images/webp/star.webp"
+                    class="mt-[24px] h-[18px]"
+                    alt="stars"
+                  />
+
+                  <p
+                    class="mt-[18px] text-[16px] leading-[150%] text-[#1A2E35]"
+                  >
+                  Lorem adipis cing elit ipsum dolor sit amet, consectetur adipis cing elit. Vivamus lacinia odio  adipiscing elit vitae vestibulum vestibulum.
+                  </p>
+                </div>
+              </div>
+              <div class="swiper-slide mr-[20px]">
+                <div
+                  class=" max-w-[364px] bg-white rounded-[4px] border border-[#E5E5E5] shadow-[0_0_13.9px_0_#0000001A] p-5"
+                >
+                  <div class="flex items-center gap-[8px]">
+                    <!-- Profile -->
+
+                    <img
+                      src="./assets/images/svg/img3.png"
+                      class="w-[60px] h-[60px] rounded-full object-cover"
+                      alt="profile"
+                    />
+
+                    <div>
+                      <h3 class="text-[24px] text-[#000000] leading-[150%] fw-normal">
+                        Jay Shah
+                      </h3>
+
+                      <p class="text-[#808080] opacity-50 text-[16px] leading-[150%]">@jayshah</p>
+                    </div>
+                  </div>
+
+                  <!-- Stars -->
+
+                  <img
+                    src="./assets/images/webp/star.webp"
+                    class="mt-[24px] h-[18px]"
+                    alt="stars"
+                  />
+
+                  <p
+                    class="mt-[18px] text-[16px] leading-[150%] text-[#1A2E35]"
+                  >
+                  Lorem adipis cing elit ipsum dolor sit amet, consectetur adipis cing elit. Vivamus lacinia odio  adipiscing elit vitae vestibulum vestibulum.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-[50px] sm:pb-[100px] xl:pb-[162px]">
+
+      <div class="max-w-4xl mx-auto px-5">
+
+          <!-- Heading -->
+          <div class="text-center mb-[52px] max-w-[620px] mx-auto pb-[4.2px]">
+
+              <h2 class="helvetica-lite text-[30px] sm:text-[38px] lg:text-[48px] leading-[110%] text-[#00171F]">
+                  Frequently Asked <span class="helvetica-bold text-[48px] leading-[110%] text-[#00171F]">Questions</span>
+              </h2>
+
+              <p class="helvetica-lite text-base leading-[150%] max-w-[556px] opacity-90 mt-[16px] mx-auto text-[#00171F]">
+                  Lorem ipsum dolor sit amet consectetur. Semper vitae nullam eget
+                  consectetur mi. Vulputate sapien a a bibendum.
+              </p>
+
+          </div>
+
+
+          <div class="space-y-5 xl:min-w-[916px]">
+
+              <!-- FAQ 1 -->
+              <div class="faq bg-[#0B3A63] rounded-xl shadow-md overflow-hidden lg:min-w-[916px] transition-all duration-500">
+
+                  <button class="faq-btn w-full flex justify-between  items-center px-6 pt-[24px] pb-[24px]">
+
+                      <span class=" faq-title text-white text-lg leading-[110%] helvetica-lite text-left">
+                          Can I switch providers if I'm currently in a contract?
+                      </span>
+
+                      <div
+                          class="icon w-7 h-7 pb-[5px] rounded-full border border-white text-white flex items-center justify-center text-xl  transition-all duration-300">
+                          −
+                      </div>
+
+                  </button>
+
+                  <div class="faq-content overflow-hidden transition-all duration-500 ease-in-out opacity-100"
+                      style="max-height:200px;">
+
+                      <div class="px-6 pb-6">
+
+                          <p class=" text-[#FEFEFE] text-14px sm:text-base leading-[150%] helvetica-lite max-w-[722px]">
+                              Yes, but some contracts may include exit fees. We can guide
+                              you through the terms of your current plan and help determine
+                              whether switching now makes sense for you.
+                          </p>
+
+                      </div>
+
+                  </div>
+
+              </div>
+
+              <!-- FAQ 2 -->
+              <div class="faq bg-white rounded-xl shadow-md overflow-hidden lg:min-w-[916px] transition-all duration-500">
+
+                  <button class="faq-btn w-full flex justify-between items-center px-6 py-6">
+
+                      <span class="faq-title text-[#1F2937] text-lg font-normal text-left">
+                          Will my service be interrupted if I switch providers?
+                      </span>
+
+                      <div
+                          class="icon w-7 h-7 pb-[5px] rounded-full border border-[#1F2937] text-[#1F2937] flex items-center justify-center text-xl transition-all duration-300">
+                          +
+                      </div>
+
+                  </button>
+
+                  <div class="faq-content overflow-hidden transition-all duration-500 ease-in-out opacity-0"
+                      style="max-height:0px;">
+
+                      <div class="px-6 pb-6">
+
+                          <p class="text-[#FEFEFE] text-sm leading-7">
+                              No. Most switches happen seamlessly without interrupting
+                              your service.
+                          </p>
+
+                      </div>
+
+                  </div>
+
+              </div>
+
+              <!-- FAQ 3 -->
+              <div class="faq bg-white rounded-xl shadow-md overflow-hidden lg:min-w-[916px] transition-all duration-500">
+
+                  <button class="faq-btn w-full flex justify-between items-center px-6 py-6">
+
+                      <span class="faq-title text-[#1F2937] text-lg font-normal text-left">
+                          How long does it take to switch providers?
+                      </span>
+
+                      <div
+                          class="icon w-7 h-7 pb-[5px] rounded-full border border-[#1F2937] text-[#1F2937] flex items-center justify-center text-xl transition-all duration-300">
+                          +
+                      </div>
+
+                  </button>
+
+                  <div class="faq-content overflow-hidden transition-all duration-500 ease-in-out opacity-0"
+                      style="max-height:0px;">
+
+                      <div class="px-6 pb-6">
+
+                          <p class="text-[#FEFEFE] text-sm leading-7">
+                              Most provider changes are completed within 1–3 business days.
+                          </p>
+
+                      </div>
+
+                  </div>
+
+              </div>
+
+              <!-- FAQ 4 -->
+              <div class="faq bg-white rounded-xl shadow-md overflow-hidden lg:min-w-[916px] transition-all duration-500">
+
+                  <button class="faq-btn w-full flex justify-between items-center px-6 py-6">
+
+                      <span class="faq-title text-[#1F2937] text-lg font-normal text-left">
+                          Is there a fee for switching providers?
+                      </span>
+
+                      <div
+                          class="icon w-7 h-7 pb-[5px] rounded-full border border-[#1F2937] text-[#1F2937] flex items-center justify-center text-xl transition-all duration-300">
+                          +
+                      </div>
+
+                  </button>
+
+                  <div class="faq-content overflow-hidden transition-all duration-500 ease-in-out opacity-0"
+                      style="max-height:0px;">
+
+                      <div class="px-6 pb-6">
+
+                          <p class="text-[#FEFEFE] text-sm leading-7">
+                              It depends on your current provider. Some contracts include
+                              exit fees while many do not.
+                          </p>
+
+                      </div>
+
+                  </div>
+
+              </div>
+
+          </div>
+
+      </div>
+
+  </section>
+
+    <section>
+      <div class="max-w-[1180px] px-5 py-0 mx-auto">
+
+          <div class="bg-[url('./assets/images/webp/newsshelter.webp')] py-[54px] px-[20px] mb-[-165px] relative z-10">
+              <h1
+                  class="helvetica-lite text-[#00171F] text-[30px] sm:text-[38px] lg:text-[48px] text-center font-normal leading-[110%] mb-[16px]">
+                  Join Our <span class="font-bold">Newsletter</span></h1>
+              <p
+                  class="helvetica-lite font-normal mb-[38px] text-center text-[14px] sm:text-[16px] text-[#172E35] leading-[150%] max-w-[620px] mx-auto">
+                  Stay up to date with the latest deals, energy-saving tips, and exclusive offers! Sign up for our
+                  newsletter and never miss out on great savings opportunities again.</p>
+              <form action="#"
+                  class="py-[9px] pl-[22px] pr-[9px] max-w-[476px] bg-white rounded-r-[100px] rounded-bl-[20px] flex items-center justify-between mx-auto">
+                  <input type="text" placeholder="Enter your email"
+                      class="w-[100%] helvetica-lite text-[#7F8A8E] text-[14px] sm:text-[16px] leading-[110%] pr-4">
+                  <button class="helvetica-bold font-bold text-[16px] leading-[100%] bg-[#007EA7] flex items-center text-[#ffffff] py-[12px] gap-[3px] px-[20px] rounded-bl-[20px] rounded-r-[50px] hover:-translate-y-2 hover:shadow-lg">Submit <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 19L19 6M6.52 6H19V18.48" stroke="white" stroke-width="1.93338" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</button>
+              </form>
+          </div>
+      </div>
+
+      <div class="bg-[url('assets/images/webp/footer3.webp')] w-full min-h-[643px]">
+
+          <div class="max-w-[1180px] mx-auto px-5 py-0">
+
+              <div class="sm:flex justify-between pt-[232px] ">
+                  <div class="max-w-[297px] ">
+                      <img width="223" height="84" src="./assets/images/svg/logo.svg" alt="footer-logo">
+                      <p class="helvetica-lite text-[#E6EBEF] mt-7 text-base  leading-[150%] opacity-90">Ut auctor nisi
+                          mauris eu
+                          tincidunt
+                          facilisi. Diam amet sollicitudin pretium maecenas ornare lacus arcu adipiscing. </p>
+                      <h3 class="helvetica-bold text-white mt-9 text-xl  leading-[100%]">Follow Us</h3>
+                      <div class="flex gap-[15.39px] items-center mt-4">
+                          <a target="_blank" href="https://in.linkedin.com/"><img width="33.5" height="33.5"
+                                  src="assets/images/svg/in.svg" alt="instant"></a>
+                          <a target="_blank" href="https://www.instagram.com/?hl=en"><img width="33.5" height="33.5"
+                                  src="./assets/images/svg/insta.svg" alt="instagram"></a>
+                          <a target="_blank" href="https://www.facebook.com/"><img width="33.5" height="33.5"
+                                  src="./assets/images/svg/facebook.svg" alt="facebook"></a>
+                          <a target="_blank" href="https://x.com/"><img width="33.5" height="33.5"
+                                  src="./assets/images/svg/x.svg" alt="twitter"></a>
+                      </div>
+                  </div>
+                  <div class="flex gap-[50px] sm:gap-[78px] mt-[30px] sm:mt-[0]">
+                      <div>
+                          <h4 class="helvetica-bold text-white text-xl leading-[150%] mb-[12px]">Quick Link</h4>
+                          <ul class="helvetica-lite text-white text-base leading-[100%] gap-[14px] opacity-90">
+                              <a href="">
+                                  <li class="helvetica-lite text-[#E6EBEF] text-base leading-[100%] mb-[14px] opacity-90">
+                                      About</li>
+                              </a>
+                              <a href="">
+                                  <li class="helvetica-lite text-[#E6EBEF] text-base leading-[100%] mb-[14px] opacity-90">
+                                      How It Works</li>
+                              </a>
+                              <a href="">
+                                  <li class="helvetica-lite text-[#E6EBEF] text-base leading-[100%] mb-[14px] opacity-90">
+                                      Services</li>
+                              </a>
+                              <a href="">
+                                  <li class="helvetica-lite text-[#E6EBEF] text-base leading-[100%] mb-[14px] opacity-90">
+                                      Testimonials</li>
+                              </a>
+                              <a href="">
+                                  <li class="helvetica-lite text-[#E6EBEF] text-base leading-[100%] mb-[14px] opacity-90">
+                                      Why Us</li>
+                              </a>
+                              <a href="">
+                                  <li class="helvetica-lite text-[#E6EBEF] text-base leading-[100%] opacity-90">FAQ</li>
+                              </a>
+                          </ul>
+                      </div>
+
+                      <div>
+                          <h4 class="helvetica-bold text-white  text-xl leading-[150%] mb-3">Services</h4>
+                          <ul class="">
+                              <a href="">
+                                  <li
+                                      class="helvetica-lite text-[#E6EBEF] text-base leading-[100%] gap-[14px] opacity-90 mb-[14px]">
+                                      Privacy Policy</li>
+                              </a>
+                              <a href="">
+                                  <li
+                                      class="helvetica-lite text-[#E6EBEF] text-base leading-[100%] gap-[14px] opacity-90">
+                                      Terms of Services</li>
+                              </a>
+
+                          </ul>
+                      </div>
+                  </div>
+              </div>
+          </div>
+          <div class="w-100  border border-[#35607F] mt-[57px] ">
+            <p class="helvetica-lite font-normal text-[#E6EBEF] text-center text-[14px] leading-[150%] py-[20px]">© 2024 BILL CENTRAL, Inc. All Rights Reserved.</p>
+          </div>
+      </div>
+  </section>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> 
+    <script src="./assets/script.js/script.js"></script>
+ 
+</body>
+
+</html>
